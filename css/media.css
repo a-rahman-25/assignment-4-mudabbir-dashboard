@@ -1,0 +1,116 @@
+/* TABLET */
+@media (max-width: 1279px){
+    aside{
+        width: 64px;
+        padding: 12px;
+    }
+    .logo div, aside h2{
+        display: none;
+    }
+    .logo{
+        justify-content: center;
+    }
+    .logo img{
+        width: 40px;
+        height: 40px;
+        padding: 12px;
+    }
+    nav a, .quick-actions a{
+        font-size: 0;
+        gap: 0;
+        justify-content: center;
+        padding: 12px 8px;
+    }
+    nav a i {
+        font-size: 16px;
+    }
+    main{
+        margin-right: 64px;
+    }
+    .dashboard-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+    .activity{
+        order: 1;
+    }
+    .chart{
+        order: 2;
+    }
+    .transactions, .monthly-bills, .account-summary{
+        order: 3;
+    }
+    .budget{
+        order: 4;
+    }
+    .payment{
+        order:5;
+        grid-row: span 2;
+    }
+
+}
+
+/* MOBILE */
+@media (max-width: 767px){
+    aside{
+        display: none;
+    }
+    main{
+        margin-right: 0;
+        padding: 16px 16px 32px;
+    }
+    .header-tool a{
+        width: 32px;
+        height: 32px;
+    }
+    .header-profile p{
+        display: none;
+    }
+    .profile-stat, .dashboard-grid{
+        grid-template-columns: 1fr;
+    }
+    .stat-card .stat-value{
+        font-size: 30px;
+        line-height: 36px;
+    }
+    .dashboard-grid section{
+        padding: 16px;
+    }
+    .transactions, .budget, .payment{
+        grid-column: auto;
+        grid-row: auto;
+    }
+    .transactions{
+        overflow-x: auto;
+    }
+    table{
+        min-width: 600px;
+    }
+    .payment{
+        order: 1;
+    }
+    .activity, .chart, .transactions, .monthly-bills, .account-summary, .budget{
+        order: 0;
+    }
+
+}
+@media (max-width:639px) {
+    header{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 16px;
+    }
+    .header-profile div{
+        display: none;
+    }
+    .header-content h1{
+        font-size: 24px;
+        line-height: 32px;
+    }
+    .header-tool{
+        width: 100%;
+    }
+    .header-profile{
+        margin-right: auto;
+    }
+}
